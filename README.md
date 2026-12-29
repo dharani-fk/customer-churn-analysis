@@ -26,6 +26,4 @@ An interactive Power BI dashboard showing which customers are leaving and what i
 - Improve onboarding and support during the first year.
 - Review Fiber Optic pricing and service quality.
 - Bundle or trial Online Security.
-- Encourage card auto-pay.
-
-*These findings show associations, not proven causes.*
+- Encourage card auto-pay
